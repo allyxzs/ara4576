@@ -1,0 +1,33 @@
+{
+ "n": 4576,
+ "name": "Home Escape Room Organizer",
+ "function": "home escape room organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff9770",
+ "layout": "dial",
+ "port": 45760,
+ "defaults": [
+  26.0,
+  6.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  19.5,
+  3.25,
+  18.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (escape room builds)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"48\" cy=\"48\" r=\"24\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"7\"/><path d=\"M66 66 L98 98 M84 84 l12 -12 M94 94 l10 -10\" stroke=\"#ff9770\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"48\" r=\"6\" fill=\"#ff9770\"/></svg>"
+}
